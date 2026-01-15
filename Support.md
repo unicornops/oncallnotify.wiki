@@ -21,7 +21,6 @@ This is the **fastest way** to get help because:
 Please check if your question has already been answered:
 - 🔍 [Search existing issues](https://github.com/unicornops/oncallnotify/issues?q=)
 - 📖 [Read the documentation](https://github.com/unicornops/oncallnotify#readme)
-- ❓ [Browse GitHub Discussions](https://github.com/unicornops/oncallnotify/discussions)
 
 ## 🐛 Reporting Bugs
 
@@ -68,18 +67,6 @@ Have an idea to improve OnCall Notify?
 
 We love hearing from users about what features would help them most!
 
-## ❓ Questions and Discussions
-
-For general questions, tips, or discussions:
-
-**[GitHub Discussions](https://github.com/unicornops/oncallnotify/discussions)**
-
-Great for:
-- How-to questions
-- General discussions about the app
-- Sharing workflows and tips
-- Connecting with other users
-
 ## 🔐 Security Issues
 
 **Do NOT open public GitHub issues for security vulnerabilities.**
@@ -98,9 +85,6 @@ Or use [GitHub Security Advisories](https://github.com/unicornops/oncallnotify/s
 Comprehensive documentation is available:
 
 - **[README](https://github.com/unicornops/oncallnotify/blob/main/README.md)** - Main documentation
-- **[Quick Start Guide](https://github.com/unicornops/oncallnotify/blob/main/Documentation/QUICKSTART.md)** - 5-minute setup
-- **[Troubleshooting Guide](https://github.com/unicornops/oncallnotify/blob/main/Documentation/TROUBLESHOOTING.md)** - Common issues
-- **[Features Documentation](https://github.com/unicornops/oncallnotify/blob/main/Documentation/FEATURES.md)** - Detailed feature guide
 
 ## 🆘 Common Issues
 
@@ -111,8 +95,6 @@ Comprehensive documentation is available:
 3. Check your internet connection
 4. Ensure your service account has active incidents or schedules
 
-**More details**: [Troubleshooting Guide](https://github.com/unicornops/oncallnotify/blob/main/Documentation/TROUBLESHOOTING.md#app-doesnt-show-any-data)
-
 ### Connection test fails
 
 - Verify the API token is correct and hasn't been revoked
@@ -120,7 +102,6 @@ Comprehensive documentation is available:
 - Review firewall or VPN settings
 - Ensure the token has proper permissions
 
-**More details**: [Troubleshooting Guide](https://github.com/unicornops/oncallnotify/blob/main/Documentation/TROUBLESHOOTING.md#connection-test-fails)
 
 ### Menu bar icon doesn't appear
 
@@ -128,7 +109,6 @@ Comprehensive documentation is available:
 - Try quitting and restarting the app
 - Check macOS menu bar icon settings
 
-**More details**: [Troubleshooting Guide](https://github.com/unicornops/oncallnotify/blob/main/Documentation/TROUBLESHOOTING.md#menu-bar-icon-doesnt-appear)
 
 ## 📞 Direct Contact
 
@@ -198,13 +178,10 @@ Want to help improve OnCall Notify?
 - **Improve Docs**: Help make documentation clearer
 - **Answer Questions**: Help other users in Discussions
 
-See [CONTRIBUTING.md](https://github.com/unicornops/oncallnotify/blob/main/CONTRIBUTING.md) for guidelines.
-
 ## 📖 Additional Resources
 
 - **Project Homepage**: [github.com/unicornops/oncallnotify](https://github.com/unicornops/oncallnotify)
 - **Changelog**: [CHANGELOG.md](https://github.com/unicornops/oncallnotify/blob/main/CHANGELOG.md)
-- **Privacy Policy**: [PRIVACY.md](https://github.com/unicornops/oncallnotify/blob/main/PRIVACY.md)
 - **License**: [GPLv3](https://github.com/unicornops/oncallnotify/blob/main/LICENSE)
 
 ## 💬 Feedback
@@ -215,15 +192,12 @@ We value your feedback! Let us know:
 - What services you'd like to see supported
 - Any other thoughts
 
-Open a [GitHub Discussion](https://github.com/unicornops/oncallnotify/discussions) to share your feedback.
-
 ---
 
 ## Quick Links
 
 - 🐛 [Report a Bug](https://github.com/unicornops/oncallnotify/issues/new)
 - 💡 [Request a Feature](https://github.com/unicornops/oncallnotify/issues/new)
-- ❓ [Ask a Question](https://github.com/unicornops/oncallnotify/discussions)
 - 📖 [Read Documentation](https://github.com/unicornops/oncallnotify#readme)
 - 🔒 [Report Security Issue](mailto:rob@unicornops.ie)
 
